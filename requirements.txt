@@ -1,0 +1,5 @@
+watchdog==6.0.0
+pystray==0.19.5
+Pillow==13.0.0
+tzdata==2026.6
+zstandard==0.25.0

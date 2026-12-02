@@ -1,0 +1,10 @@
+/.venv/
+/build/
+/dist/
+/data/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.zip
+rclone.conf
+.env
